@@ -20,4 +20,28 @@ type ResponseTypeService = number | undefined;   //esto con el fin de reutilizar
 //lo usamos con:
 let response6: ResponseTypeService; 
 let response7: ResponseTypeService;
+```
+
+- ASSERTION
+
+Una aserción de tipo (o type assertion) en TypeScript es una forma de indicarle al compilador qué tipo de dato tiene una variable
+
+Ejemplos de uso:
+
+1. Sintaxis con as (Recomendada)
+
+````typescript
+let valor: unknown = "Hola Mundo";
+
+// TypeScript sabe que es 'unknown', pero le decimos que lo trate como 'string'
+let longitud: number = (valor as string).length;
 ````
+
+2. Sintaxis con <> (Alternativa)
+
+```typescript
+let valor: unknown = "Hola Mundo";
+
+let longitud: number = (<string>valor).length;
+```
+
